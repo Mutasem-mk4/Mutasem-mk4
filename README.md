@@ -1,65 +1,16 @@
-<div align="center">
+# Mutasem Kharma
 
-<!-- Animated Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Mutasem%20Kharma&fontSize=70&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Mutasem-mk4%20%7C%20Security%20Engineer%20%7C%20eBPF%20Specialist%20%7C%20Creator&descAlignY=55&descAlign=50&fontFace=Dancing%20Script" width="100%" />
+Computer Engineering student at Al-Balqa Applied University in Amman, graduating in 2027. I build AI workflows and backend systems in Python and Go, along with open-source Linux tools for observability and security.
 
-</div>
+**Seeking a Spring 2027 university internship in applied AI, automation, or backend engineering.**
 
-<div align="center">
+[Portfolio](https://mutasem.tech/) · [Download CV](https://mutasem.tech/Mutasem_Kharma_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/mutasem-kharma-668499289/)
 
-<!-- Typing SVG -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=1000&size=30&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=false&repeat=true&width=800&lines=+Hi%2C+I+am+Mutasem+Kharma;+Security+Engineer+%7C+eBPF+Specialist;+Author+of+procscope+%7C+gspy+%7C+Vex;+Linux+Internals+%7C+C+%7C+Go+%7C+Rust+%7C+AI" alt="Typing animation" />
+## Selected projects
 
-<br/>
+- [HISN-OT](https://github.com/Mutasem-mk4/hisn-ot-prototype) — Python and LangGraph agent that collects Nokia/CAMARA sandbox evidence for a separate policy engine in an industrial simulation. [Demo screenshot](https://github.com/Mutasem-mk4/hisn-ot-prototype/blob/main/artifacts/submission-comparison.png)
+- [SentinelAegis](https://github.com/Mutasem-mk4/sentinelAegis) — Fraud detection prototype with a Go backend, multi-agent consensus, REST, and server-sent events. [Demo results](https://github.com/Mutasem-mk4/sentinelAegis#sample-results)
+- [procscope](https://github.com/Mutasem-mk4/procscope) and [gspy](https://github.com/Mutasem-mk4/gspy) — Linux process and Go runtime observation tools built with eBPF. Both are packaged in [BlackArch](https://github.com/BlackArch/blackarch/tree/master/packages) and listed in [Awesome Go](https://github.com/avelino/awesome-go#security).
+- [Specter-RAG](https://github.com/Mutasem-mk4/Specter-RAG) — Local document Q&A prototype using Ollama and ChromaDB.
 
-<!-- Profile Views + Followers + Focus Row -->
-<img src="https://komarev.com/ghpvc/?username=Mutasem-mk4&label=Profile+Views&color=0e75b6&style=flat-square" />
-&nbsp;
-<img src="https://img.shields.io/github/followers/Mutasem-mk4?label=Followers&style=flat-square&color=36BCF7&logo=github" />
-&nbsp;
-<img src="https://img.shields.io/badge/Focus-Security%20%7C%20eBPF%20%7C%20AI-blueviolet?style=flat-square" />
-&nbsp;
-<img src="https://img.shields.io/badge/Open%20For-Research%20%26%20Collabs-brightgreen?style=flat-square" />
-
-</div>
-
----
-
-## 🧑‍💻 Who am I?
-
-<table>
-  <tr>
-    <td width="60%" valign="top">
-      I'm <b>Mutasem Kharma</b>, a <b>Security Engineer & eBPF Specialist</b> based in Amman, Jordan 🇯🇴.<br><br>
-      I specialize in <b>Linux Kernel Internals, eBPF-driven Digital Forensics & Incident Response (DFIR)</b>, and low-overhead malware triage tools.
-      <br><br>
-      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=2000&pause=2000&color=36BCF7&center=false&vCenter=true&width=450&lines=%3E_Motto:~%20%22Automate%20Security.%20Zero%20Overhead.%22;%3E_Status:~%20Tracing_Syscalls...%E2%96%88" alt="Motto"/>
-    </td>
-    <td width="40%" valign="top">
-      <h3>Flagship Research</h3>
-      <p><b>procscope</b><br>Zero-overhead eBPF process tracer for Linux malware triage</p>
-      <p><b>gspy</b><br>eBPF-driven DFIR framework for live Go malware analysis</p>
-      <p><b>Vex</b><br>High-performance BOLA/IDOR vulnerability scanner</p>
-    </td>
-  </tr>
-</table>
-
-## 🌐 Let's Connect 
-
-<a href="mailto:kharma.mutasem@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://twitter.com/mutasem_mk4"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://www.linkedin.com/in/mutasem-kharma-668499289/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://mutasem-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-
-## 📈 Activity & Stats
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mutasem-mk4&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="85%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Mutasem-mk4&theme=tokyonight&hide_border=true" height="180px" />
-  <img src="https://github-readme-stats.vercel.app/api?username=Mutasem-mk4&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" height="180px" />
-</div>
+[Email me about an internship](mailto:kharma.mutasem@gmail.com)
